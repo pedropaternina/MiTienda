@@ -28,7 +28,9 @@ const subtitle = computed(
           </p>
         </div>
 
-        <SkeletonLoader width="w-full" height="h-[520px]" rounded="rounded-3xl" />
+        <div class="w-full h-[520px] rounded-3xl overflow-hidden">
+          <img src="/MiTienda/1.jpeg" class="w-full h-full object-cover" />
+        </div>
       </div>
     </div>
 

@@ -39,10 +39,10 @@ const goals = [
       class="w-[45vw] h-[45vh] rounded-2xl border border-border flex items-center justify-center"
       style="background: var(--color-surface)"
     >
-      <div class="flex flex-col items-center gap-3" style="color: var(--color-text-muted)">
-        <ShoppingBag style="width: 48px; height: 48px; color: var(--color-accent-400)" />
-        <p class="text-sm">Vista previa de tu tienda</p>
-      </div>
+      <img
+        src="/MiTienda/1.jpeg"
+        class="w-[45vw] h-[45vh] rounded-2xl border border-border object-cover"
+      />
     </div>
   </section>
 
@@ -120,11 +120,8 @@ const goals = [
             Cargá tu catálogo con fotos, precios y stock. Actualizá en segundos desde cualquier
             dispositivo.
           </p>
-          <div
-            class="w-full h-52 rounded-xl border border-border flex items-center justify-center"
-            style="background: var(--color-background)"
-          >
-            <p class="text-xs" style="color: var(--color-text-muted)">Vista previa del catálogo</p>
+          <div class="w-full h-52 rounded-xl border border-border overflow-hidden">
+            <img src="/MiTienda/2.jpeg" class="w-full h-full object-cover" />
           </div>
         </div>
 
@@ -140,14 +137,11 @@ const goals = [
           </div>
           <h5 class="font-display text-2xl" style="color: var(--color-text)">Pagos colombianos</h5>
           <p class="text-sm leading-relaxed" style="color: var(--color-text-muted)">
-            PSE, Nequi y tarjetas débito/crédito integradas. Tus clientes pagan como prefieren, vos
-            recibís sin fricción.
+            PSE, Nequi y tarjetas débito/crédito integradas. Tus clientes pagan como prefieren, tu
+            recibes sin complicación.
           </p>
-          <div
-            class="w-full h-52 rounded-xl border border-border flex items-center justify-center"
-            style="background: var(--color-background)"
-          >
-            <p class="text-xs" style="color: var(--color-text-muted)">Vista previa del checkout</p>
+          <div class="w-full h-52 rounded-xl border border-border overflow-hidden">
+            <img src="/MiTienda/3.jpeg" class="w-full h-full object-cover" />
           </div>
         </div>
       </div>
