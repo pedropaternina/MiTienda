@@ -29,7 +29,7 @@ const subtitle = computed(
         </div>
 
         <div class="w-full h-[520px] rounded-3xl overflow-hidden">
-          <img src="/MiTienda/1.jpeg" class="w-full h-full object-cover" />
+          <img src="/1.jpeg" class="w-full h-full object-cover" />
         </div>
       </div>
     </div>

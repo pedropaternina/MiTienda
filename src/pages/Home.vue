@@ -39,10 +39,7 @@ const goals = [
       class="w-[45vw] h-[45vh] rounded-2xl border border-border flex items-center justify-center"
       style="background: var(--color-surface)"
     >
-      <img
-        src="/MiTienda/1.jpeg"
-        class="w-[45vw] h-[45vh] rounded-2xl border border-border object-cover"
-      />
+      <img src="/1.jpeg" class="w-[45vw] h-[45vh] rounded-2xl border border-border object-cover" />
     </div>
   </section>
 
@@ -121,7 +118,7 @@ const goals = [
             dispositivo.
           </p>
           <div class="w-full h-52 rounded-xl border border-border overflow-hidden">
-            <img src="/MiTienda/2.jpeg" class="w-full h-full object-cover" />
+            <img src="/2.jpeg" class="w-full h-full object-cover" />
           </div>
         </div>
 
@@ -141,7 +138,7 @@ const goals = [
             recibes sin complicación.
           </p>
           <div class="w-full h-52 rounded-xl border border-border overflow-hidden">
-            <img src="/MiTienda/3.jpeg" class="w-full h-full object-cover" />
+            <img src="/3.jpeg" class="w-full h-full object-cover" />
           </div>
         </div>
       </div>
